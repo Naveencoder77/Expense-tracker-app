@@ -1,3 +1,33 @@
+# 💰 Expense Tracker App
+
+A simple web app to track income and expenses, built using **React.js**.  
+Users can add transactions, filter them by category/month, and view their balance in charts.  
+
+
+
+## 🚀 Tech Stack
+- React.js  
+- JavaScript  
+- HTML, CSS  
+
+
+
+## ✨ Features
+- Add income and expenses  
+- Filter transactions by month & category  
+- Data stored in local storage  
+- Interactive charts for expense summary  
+
+
+
+## ▶️ How to Run
+Clone the repo and run locally:
+
+```bash
+git clone https://github.com/Naveencoder77/Expense-Tracker.git
+cd Expense-Tracker
+npm install
+npm start
 # React + Vite
 
 This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
