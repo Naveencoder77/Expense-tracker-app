@@ -15,7 +15,7 @@ function Transaction({ addTransaction}){
             amount: parseFloat(amount),
             type: type,
             category: category,
-            date: new Date().getMonth() + 1,
+            date: new Date().toLocaleString(),
             isIssued:true,
            
         });
@@ -28,9 +28,10 @@ function Transaction({ addTransaction}){
 
 
     return(
-        <div>
+        <div className="tr-full">
+          <h2>Add Transaction</h2>
           <form onSubmit={handleSubmit}>
-            <input type="number" value={amount}
+            <input type="number" value={amount} className="tr-inbox"
               onChange={(e)=> setAmount(e.target.value)}
               placeholder="Enter amount"/>
 
@@ -60,7 +61,7 @@ function Transaction({ addTransaction}){
           </>)}
            </select>
 
-           <button type="submit">Add</button>
+           <button className="tr-button" type="submit">+ Add Transaction</button>
           </form>
                 
             

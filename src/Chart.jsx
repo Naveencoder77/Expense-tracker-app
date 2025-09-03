@@ -30,19 +30,23 @@ return matchCategory && matchMonth;
 
   return (
      <>
-       <input type="text" 
-       placeholder="enter category"
+      <div>
+        <div className="char-inboxFull">
+          <h2>Analyze Transaction</h2>
+       <input className="char-inbox"type="text" 
+       placeholder="enter category to filter"
        value={searchCategory} 
        onChange={(e)=> setSearchCategory(e.target.value)}/>
        
-       <input
+       <input className="char-inbox"
         type="number"
-        placeholder="Month (1-12)"
+        placeholder="Enter Month (1-12) to filter"
         value={month}
         onChange={(e) => setMonth(e.target.value)}          // updates month filter
       />
+      </div>
 
-    <div style={{ display: "flex", justifyContent: "center", marginTop: "20px" }}>
+    <div className="char-chartFull" style={{ display: "flex", justifyContent: "center", marginTop: "20px"}}>
       <BarChart
         width={500}
         height={300}
@@ -54,8 +58,10 @@ return matchCategory && matchMonth;
         <YAxis />
         <Tooltip />
         <Legend />
-        <Bar dataKey="amount" fill="#8884d8" />
+        <Bar dataKey="amount" fill="#4dc4e2ff" />
       </BarChart>
+    </div>
+
     </div>
     </>
   );

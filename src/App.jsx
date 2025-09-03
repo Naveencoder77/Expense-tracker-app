@@ -4,6 +4,7 @@ import Balance from './Balance.jsx'
 import Transaction from './Transaction.jsx'
 import TransactionList from "./TransactionList.jsx"
 import Chart from "./Chart.jsx"
+import "./style.css";
 function App() {
   const[transactions,setTransactions]=useState(() => {
     const saved = localStorage.getItem("transactions");
@@ -34,10 +35,16 @@ function App() {
   return (
     <>
      <Header/>
+     <div className="balance-section">
+     <div className="top-row">
      <Balance  balance={balance} income={income} expense={expense}/>
      <Transaction addTransaction={addTransaction}/>
+     </div>
+     <div className="bottom-row">
      <TransactionList transactions={transactions}  setTransactions={setTransactions}/>
      <Chart transactions={transactions}/>
+     </div>
+     </div>
     </>
   );
 }
